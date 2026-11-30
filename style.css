@@ -1,0 +1,91 @@
+.logo{
+    width: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+h2{
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+}
+
+.container{
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.hero-image{
+    background-image: linear-gradient(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5);
+    height: 15%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+.card{
+    position: static;
+    transform: none;
+    text-align: left;
+}
+
+.card-body{
+    position: static;
+    transform: none;
+    text-align: left;
+}
+
+.form-label{
+    position: static;
+    transform: none;
+    text-align: left;
+}
+
+.form-control{
+    position: static;
+    transform: none;
+    text-align: left;
+}
+
+.card h2{
+    text-align: center;
+}
+
+.hero-image h2{
+    position: static;
+    top: auto;
+    bottom: auto;
+    left: auto;
+    right: auto;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    transform: none;
+    z-index: auto;
+}
+
+.card-body h2{
+    position: static;
+    top: auto;
+    bottom: auto;
+    left: auto;
+    right: auto;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    transform: none;
+    z-index: auto;
+}
+
+.footer{
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+}

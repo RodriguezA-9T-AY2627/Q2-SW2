@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SW 2</title>
+
+    <!--CSS-->
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+    <!--BS5-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+
+<!--NAVIGATION BAR-->
+<nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+    <div class="container-fluid">
+        <a href="index.html" class="school navbar-brand">
+            <img src="image.png" class="logo" alt="School Logo">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mynavbar">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="enroll.html">Enroll</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="contact.html">Contact Us</a>
+                </li>
+            </ul>
+            <form class="d-flex">
+                <input class="form-control me-2" type="search" placeholder="Search">
+                <button type="submit" class="btn btn-primary fw-semibold">Search</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+<!--MAIN-->
+<main class="hero-image">
+    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/affba656-d015-4b96-a8ba-3ef5bbbc2c39/OBMC+MONTESSORI+GH+-+AY+2026+FA.jpg" class="img-fluid">
+
+    <section class="getintouch-page py-5">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h1 class="fw-bold text-dark mb-1">Get in Touch</h1>
+                <p class="text-dark mb-0">
+                    We'd love to hear from you! Send us a message using the form below.
+                </p>
+            </div>
+
+            <div class="row g-4 align-items-start" id="send-message">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-sm rounded-3 bg-white">
+                        <div class="card-body p-4">
+                            <h2 class="h5 fw-bold text-primary mb-3">Send Us a Message!</h2>
+                            <form>
+                                <div class="row g-3 mb-3">
+                                    <div class="col-md-6">
+                                        <input type="text" class="form-control" placeholder="First Name" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <input type="text" class="form-control" placeholder="Last Name" required>
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <input type="email" class="form-control" placeholder="Email Address" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <select class="form-select" aria-label="Subject">
+                                        <option selected>Subject Dropdown...</option>
+                                        <option value="admissions">Admissions</option>
+                                        <option value="general">General Inquiry</option>
+                                        <option value="registrar">Registrar's Office</option>
+                                    </select>
+                                </div>
+
+                                <div class="mb-3">
+                                    <textarea class="form-control" rows="4" placeholder="Your Message Here..."></textarea>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary w-100 fw-semibold">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm rounded-3 overflow-hidden bg-white">
+                        <div class="bg-primary text-white px-4 py-3">
+                            <h2 class="h5 fw-semibold mb-0">Contact Info</h2>
+                        </div>
+                        <div class="card-body p-4 small">
+                            <div class="mb-3">
+                                <div class="fw-bold text-dark">Office Address:</div>
+                                <div class="text-secondary">3 Eisenhower St., Bgy. Greenhills, San Juan City, Metro Manila, Philippines
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <div class="fw-bold text-dark">Phone:</div>
+                            <div class="text-secondary">+63 2 8722 9720 to 26</div>
+                            </div>
+
+                            <div class="mb-3">
+                                <div class="fw-bold text-dark">Email:</div>
+                            <div class="text-secondary">info@obmontessori.edu.ph</div>
+                            </div>
+
+                            <div>
+                                <div class="fw-bold text-dark">Working Hours:</div>
+                            <div class="text-secondary">Mon-Fri: 8:00 A.M.- 3:00 / 4:00 P.M.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!--FOOTER SECTION-->
+<div class="footer bg-dark text-white p-3">
+    <p class="mb-0 text-center">© 2026 | Alyssandra Rodriguez | 9-Topaz | Q2 SW2</p>
+</div>
+
+</body>
+</html>
